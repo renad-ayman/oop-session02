@@ -1,0 +1,17 @@
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\bin\Debug\net8.0\OOP 2nd Assignment.exe
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\bin\Debug\net8.0\OOP 2nd Assignment.deps.json
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\bin\Debug\net8.0\OOP 2nd Assignment.runtimeconfig.json
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\bin\Debug\net8.0\OOP 2nd Assignment.runtimeconfig.dev.json
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\bin\Debug\net8.0\OOP 2nd Assignment.dll
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\bin\Debug\net8.0\OOP 2nd Assignment.pdb
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd Assignment.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd Assignment.AssemblyInfo.cs
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd Assignment.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd Assignment.sourcelink.json
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd Assignment.dll
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\refint\OOP 2nd Assignment.dll
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd Assignment.pdb
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd Assignment.genruntimeconfig.cache
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\ref\OOP 2nd Assignment.dll
+C:\Users\dell\source\repos\OOP 2nd Assignment\OOP 2nd Assignment\obj\Debug\net8.0\OOP 2nd .19F59E5B.Up2Date
